@@ -1,0 +1,293 @@
+{
+  "companies": [
+    {
+      "id": "companyA",
+      "name": "Company A",
+      "accounts": [
+        {
+          "id": "acc1",
+          "name": "Account 1",
+          "balance": 21337,
+          "currency": "INR",
+          "transactions": [
+            {
+              "date": "07/05/2024 01:04 PM",
+              "credit": 21337,
+              "balance": 21337,
+              "utr": "1000000",
+              "upi": "AC0CF407QHU"
+            },
+            {
+              "date": "04/05/2024 12:38 PM",
+              "credit": 21337,
+              "balance": 21337,
+              "utr": "CMS4136431811",
+              "upi": "0104SLEFTPL"
+            },
+            {
+              "date": "02/05/2024 10:15 AM",
+              "credit": 10500,
+              "balance": 31837,
+              "utr": "CMS4183930",
+              "upi": "ABCD12EFGH"
+            },
+            {
+              "date": "29/04/2024 04:22 PM",
+              "credit": 7500,
+              "balance": 39337,
+              "utr": "CMS442231",
+              "upi": "PLJQ827UIH"
+            },
+            {
+              "date": "27/04/2024 09:45 AM",
+              "credit": 12450,
+              "balance": 51787,
+              "utr": "CMS41987",
+              "upi": "PAYTM96UI"
+            },
+            {
+              "date": "25/04/2024 03:19 PM",
+              "credit": 3400,
+              "balance": 55187,
+              "utr": "CMS410923",
+              "upi": "AXIS22134"
+            },
+            {
+              "date": "23/04/2024 05:41 PM",
+              "credit": 8900,
+              "balance": 64087,
+              "utr": "CMS416721",
+              "upi": "YBL8765TG"
+            },
+            {
+              "date": "20/04/2024 02:22 PM",
+              "credit": 6700,
+              "balance": 70787,
+              "utr": "CMS49980",
+              "upi": "ICICU0987"
+            },
+            {
+              "date": "18/04/2024 01:05 PM",
+              "credit": 10500,
+              "balance": 81287,
+              "utr": "CMS4095567722",
+              "upi": "PNB65478UIO"
+            }
+          ]
+        },
+        {
+          "id": "acc2",
+          "name": "Account 2",
+          "balance": 5015.69,
+          "currency": "INR",
+          "transactions": [
+            {
+              "date": "28/03/2024 05:09 PM",
+              "credit": 5015.69,
+              "balance": 5015.69,
+              "utr": "CMS3956666735",
+              "upi": "AC0CF7RRUY407QHU"
+            },
+            {
+              "date": "26/03/2024 04:41 PM",
+              "credit": 3200,
+              "balance": 8215.69,
+              "utr": "CMS3952334875",
+              "upi": "YBL55678QWE"
+            },
+            {
+              "date": "24/03/2024 12:30 PM",
+              "credit": 2700,
+              "balance": 10915.69,
+              "utr": "CMS3947789023",
+              "upi": "HDFC88765UI"
+            },
+            {
+              "date": "21/03/2024 10:45 AM",
+              "credit": 1500,
+              "balance": 12415.69,
+              "utr": "CMS3942210043",
+              "upi": "PAYTM55667LOP"
+            },
+            {
+              "date": "19/03/2024 02:09 PM",
+              "credit": 3400,
+              "balance": 15815.69,
+              "utr": "CMS3938890012",
+              "upi": "BHIMUPI2342"
+            },
+            {
+              "date": "16/03/2024 09:30 AM",
+              "credit": 2100,
+              "balance": 17915.69,
+              "utr": "CMS3934120098",
+              "upi": "AXIS90980KLO"
+            },
+            {
+              "date": "14/03/2024 11:00 AM",
+              "credit": 1800,
+              "balance": 19715.69,
+              "utr": "CMS3931087263",
+              "upi": "ICICUPI1122"
+            },
+            {
+              "date": "12/03/2024 04:50 PM",
+              "credit": 2400,
+              "balance": 22115.69,
+              "utr": "CMS3927789009",
+              "upi": "SBI99877WER"
+            },
+            {
+              "date": "10/03/2024 01:15 PM",
+              "credit": 1500,
+              "balance": 23615.69,
+              "utr": "CMS3923322455",
+              "upi": "BOB55443UPI"
+            },
+            {
+              "date": "08/03/2024 05:11 PM",
+              "credit": 5000,
+              "balance": 28615.69,
+              "utr": "CMS3919988234",
+              "upi": "HDFCUPI2234"
+            },
+            {
+              "date": "06/03/2024 02:42 PM",
+              "credit": 4300,
+              "balance": 32915.69,
+              "utr": "CMS3916651234",
+              "upi": "YBLUPI9988"
+            },
+            {
+              "date": "03/03/2024 11:22 AM",
+              "credit": 6000,
+              "balance": 38915.69,
+              "utr": "CMS3912234477",
+              "upi": "AXISUPI5544"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "companyB",
+      "name": "Company B",
+      "accounts": [
+        {
+          "id": "acc3",
+          "name": "Company B - Acc 1",
+          "balance": 16000,
+          "currency": "INR",
+          "transactions": [
+            {
+              "date": "19/03/2024 11:33 PM",
+              "credit": 16000,
+              "balance": 16000,
+              "utr": "CMS3938564916",
+              "upi": "AC0CF7RRUY407QHU"
+            },
+            {
+              "date": "16/03/2024 10:45 AM",
+              "credit": 2500,
+              "balance": 18500,
+              "utr": "CMS3935123411",
+              "upi": "YBL88900UPI"
+            },
+            {
+              "date": "13/03/2024 09:30 AM",
+              "credit": 3400,
+              "balance": 21900,
+              "utr": "CMS3931147771",
+              "upi": "HDFC33221UPI"
+            },
+            {
+              "date": "11/03/2024 05:12 PM",
+              "credit": 4000,
+              "balance": 25900,
+              "utr": "CMS3928765555",
+              "upi": "ICICUPI7899"
+            },
+            {
+              "date": "08/03/2024 03:30 PM",
+              "credit": 1800,
+              "balance": 27700,
+              "utr": "CMS3925440012",
+              "upi": "AXIS33445UPI"
+            },
+            {
+              "date": "05/03/2024 02:22 PM",
+              "credit": 3600,
+              "balance": 31300,
+              "utr": "CMS3922218876",
+              "upi": "PAYTM88765UPI"
+            }
+          ]
+        },
+        {
+          "id": "acc4",
+          "name": "Company B - Acc 2",
+          "balance": 22000,
+          "currency": "INR",
+          "transactions": [
+            {
+              "date": "22/03/2024 02:15 PM",
+              "credit": 22000,
+              "balance": 22000,
+              "utr": "CMS3941213321",
+              "upi": "AC0CF7RRUY407QHU"
+            },
+            {
+              "date": "20/03/2024 09:40 AM",
+              "credit": 3100,
+              "balance": 25100,
+              "utr": "CMS3939981123",
+              "upi": "BHIMUPI2211"
+            },
+            {
+              "date": "18/03/2024 11:10 AM",
+              "credit": 2700,
+              "balance": 27800,
+              "utr": "CMS3936722211",
+              "upi": "PAYTM88777KJ"
+            },
+            {
+              "date": "15/03/2024 04:55 PM",
+              "credit": 1800,
+              "balance": 29600,
+              "utr": "CMS3933322345",
+              "upi": "HDFCUPI7654"
+            },
+            {
+              "date": "13/03/2024 03:33 PM",
+              "credit": 2500,
+              "balance": 32100,
+              "utr": "CMS3930045566",
+              "upi": "YBLUPI8876"
+            },
+            {
+              "date": "10/03/2024 12:25 PM",
+              "credit": 3100,
+              "balance": 35200,
+              "utr": "CMS3926677788",
+              "upi": "AXISUPI3344"
+            },
+            {
+              "date": "08/03/2024 05:10 PM",
+              "credit": 4200,
+              "balance": 39400,
+              "utr": "CMS3923344122",
+              "upi": "ICICUPI8822"
+            },
+            {
+              "date": "06/03/2024 10:15 AM",
+              "credit": 1900,
+              "balance": 41300,
+              "utr": "CMS3920099811",
+              "upi": "SBIUPI4433"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
